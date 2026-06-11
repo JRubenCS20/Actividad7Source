@@ -1,4 +1,5 @@
 package es.dsw.app;
+import es.dsw.models.Alumno;
 import es.dsw.models.Profesor;
 
 public class Actividad7Application {
@@ -16,9 +17,8 @@ public class Actividad7Application {
 		System.out.println("El nuevo profesor se llama " + objProfesor.getNombre());
 
 
-
-
-
+		Alumno objAlumno = new Alumno("Pepita", "Sánchez", "Martín", "44332234L");
+		System.out.println("El nuevo alumno se llama " + objAlumno.getNombre());
 		
 	}
 
